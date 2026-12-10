@@ -1,0 +1,28 @@
+# Qt Creator
+*.user
+*.user.*
+*.autosave
+
+# CMake build files
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Compiled files
+*.exe
+*.dll
+*.obj
+*.o
+*.pdb
+*.lib
+
+# Visual Studio
+.vs/
+
+# Windows
+Thumbs.db
+Desktop.ini
