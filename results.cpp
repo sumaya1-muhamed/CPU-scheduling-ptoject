@@ -7,7 +7,6 @@ std::vector<GanttBlock> makeGantt(const std::vector<int>& timeline)
     int start = 0;
 
     for (int t = 1; t <= total; t++) {
-        // a block ends when the next time unit has a different process (or the end is reached)
         if (t == total || timeline[t] != timeline[t - 1]) {
             int id = timeline[t - 1];
             if (id == 0) id = -1;          
